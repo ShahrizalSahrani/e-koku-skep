@@ -1,0 +1,7 @@
+{
+  "name": "e-Koku SKEP",
+  "description": "Sistem pengurusan kehadiran dan pelaporan kokurikulum untuk SK Kepayang. Memudahkan guru mencatat kehadiran murid, memuat naik gambar aktiviti, dan menjana laporan lengkap.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
